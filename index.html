@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Registration Portal</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-shapes">
+        <!-- Changed shapes slightly for registration page -->
+        <div class="shape shape-2" style="top: -5%; left: -5%;"></div>
+        <div class="shape shape-3" style="bottom: -10%; right: -5%;"></div>
+        <div class="shape shape-1" style="top: 30%; right: 20%;"></div>
+    </div>
+    
+    <div class="login-container">
+        <div class="glass-panel" style="padding: 30px 40px;">
+            <div class="login-header">
+                <h2>Create Account</h2>
+                <p>Join us to get started</p>
+            </div>
+            
+            <form id="registerForm" class="login-form">
+                <div class="input-group">
+                    <i class="fa-regular fa-user input-icon"></i>
+                    <input type="text" id="fullname" required placeholder=" ">
+                    <label for="fullname">Full Name</label>
+                </div>
+                
+                <div class="input-group">
+                    <i class="fa-regular fa-envelope input-icon"></i>
+                    <input type="email" id="email" required placeholder=" ">
+                    <label for="email">Email Address</label>
+                </div>
+                
+                <div class="input-group">
+                    <i class="fa-solid fa-lock input-icon"></i>
+                    <input type="password" id="password" required placeholder=" ">
+                    <label for="password">Password</label>
+                    <button type="button" class="toggle-password">
+                        <i class="fa-regular fa-eye"></i>
+                    </button>
+                </div>
+
+                <div class="input-group">
+                    <i class="fa-solid fa-lock input-icon"></i>
+                    <input type="password" id="confirmPassword" required placeholder=" ">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <button type="button" class="toggle-password">
+                        <i class="fa-regular fa-eye"></i>
+                    </button>
+                </div>
+                
+                <div class="form-actions" style="margin-top: -10px;">
+                    <label class="checkbox-container">
+                        <input type="checkbox" id="terms" required>
+                        <span class="checkmark"></span>
+                        I agree to the <a href="#" style="color: #3b82f6; text-decoration: none;">Terms</a>
+                    </label>
+                </div>
+                
+                <button type="submit" class="submit-btn" id="submitBtn">
+                    <span>Sign Up</span>
+                    <i class="fa-solid fa-user-plus"></i>
+                </button>
+            </form>
+            
+            <div class="social-login">
+                <p>Or sign up with</p>
+                <div class="social-icons">
+                    <button class="social-btn"><i class="fa-brands fa-google"></i></button>
+                    <button class="social-btn"><i class="fa-brands fa-github"></i></button>
+                    <button class="social-btn"><i class="fa-brands fa-apple"></i></button>
+                </div>
+            </div>
+            
+            <p class="register-prompt">Already have an account? <a href="index.html">Sign in here</a></p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
